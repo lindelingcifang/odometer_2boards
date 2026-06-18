@@ -1,0 +1,58 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Cortex Debug (F405)",
+            "cwd": "${workspaceFolder}",
+            "executable": "${workspaceFolder}/build/CM4_stm32.elf",
+            "request": "launch",
+            "type": "cortex-debug",
+            "servertype": "openocd",
+            "serverpath": "D:/msys64/mingw64/bin/openocd.exe",
+            "runToEntryPoint": "main",
+            "postStartSessionCommands": [
+                "continue"
+            ],
+            "gdbPath": "D:/arm-none-eabi-gcc/arm-gnu-toolchain-15.2.rel1-mingw-w64-i686-arm-none-eabi/bin/arm-none-eabi-gdb.exe",
+            "debuggerArgs": [
+                "-ex",
+                "set pagination off",
+                "-ex",
+                "set confirm off"
+            ],
+            "showDevDebugOutput": "raw",
+            "device": "STM32F405RG",
+            "configFiles": [
+                "D:/msys64/mingw64/share/openocd/scripts/interface/stlink.cfg",
+                "D:/msys64/mingw64/share/openocd/scripts/target/stm32f4x.cfg"
+            ],
+            "svdFile": "${workspaceFolder}/STM32F405.svd"
+        },
+        {
+            "name": "C/C++: g++.exe 构建和调试活动文件",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${fileDirname}\\${fileBasenameNoExtension}.exe",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "D:/msys64/mingw64/bin",
+            "environment": [],
+            "externalConsole": false,
+            "MIMode": "gdb",
+            "miDebuggerPath": "D:\\msys64\\mingw64\\bin\\gdb.exe",
+            "setupCommands": [
+                {
+                    "description": "为 gdb 启用整齐打印",
+                    "text": "-enable-pretty-printing",
+                    "ignoreFailures": true
+                },
+                {
+                    "description": "将反汇编风格设置为 Intel",
+                    "text": "-gdb-set disassembly-flavor intel",
+                    "ignoreFailures": true
+                }
+            ],
+            "preLaunchTask": "C/C++: g++.exe 生成活动文件"
+        }
+    ]
+}

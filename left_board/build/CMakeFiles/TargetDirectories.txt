@@ -1,0 +1,6 @@
+E:/zjunlict/odometer_2boards/left_board/build/CMakeFiles/CM4_stm32.dir
+E:/zjunlict/odometer_2boards/left_board/build/CMakeFiles/edit_cache.dir
+E:/zjunlict/odometer_2boards/left_board/build/CMakeFiles/rebuild_cache.dir
+E:/zjunlict/odometer_2boards/left_board/build/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir
+E:/zjunlict/odometer_2boards/left_board/build/cmake/stm32cubemx/CMakeFiles/edit_cache.dir
+E:/zjunlict/odometer_2boards/left_board/build/cmake/stm32cubemx/CMakeFiles/rebuild_cache.dir

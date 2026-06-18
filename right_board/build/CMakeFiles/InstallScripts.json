@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"E:/zjunlict/odometer_2boards/right_board/build/cmake_install.cmake",
+		"E:/zjunlict/odometer_2boards/right_board/build/cmake/stm32cubemx/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

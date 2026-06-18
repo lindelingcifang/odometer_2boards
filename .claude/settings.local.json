@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pdftotext \"E:\\\\zjunlict\\\\mouse\\\\sensor\\\\odometer_2boards_org\\\\odometer_2boards\\\\C41346211_专用传感器_PAW3395DM-T6QU_规格书_WJ1790338.PDF\" -)",
+      "Bash(pdftotext \"E:/zjunlict/mouse/sensor/odometer_2boards_org/odometer_2boards/PAW3395DM-T6QU.pdf\" \"E:/zjunlict/mouse/sensor/odometer_2boards_org/odometer_2boards/PAW3395_full.txt\")"
+    ]
+  }
+}
