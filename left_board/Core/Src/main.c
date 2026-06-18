@@ -644,6 +644,22 @@ int main(void)
   read = read_register(0x4E);
   write_register(0x7F, 0x00);
 
+  /* Disable all Rest modes to keep sensor always in Run mode.
+   * Register 0x40 (PERFORMANCE), Bit 7 (AWAKE):
+   *   0 = Enable Rest Mode (default)
+   *   1 = Disable Rest Mode
+   * When Rest mode is enabled, PAW3395 auto-downshifts:
+   *   Run -> Rest1 (<2ms wake) -> Rest2 (<200ms wake) -> Rest3 (<1000ms wake)
+   * Rest2/3 wakeup latency causes ~100ms delay on poor surfaces.
+   * Setting AWAKE=1 forces continuous Run mode, eliminating this latency.
+   */
+  write_register(0x7F, 0x00);
+  {
+    uint8_t reg40 = read_register(0x40);
+    reg40 |= 0x80;
+    write_register(0x40, reg40);
+  }
+
   HAL_TIM_Base_Start_IT(&htim3);
 
   while (1)
